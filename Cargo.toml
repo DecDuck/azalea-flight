@@ -1,0 +1,16 @@
+[package]
+name = "azalea-flight"
+version = "0.1.0"
+edition = "2024"
+
+description = "Elytra flight for azalea bots: rocket boosting, obstacle avoidance and safe landing."
+license = "MIT"
+
+[dependencies]
+azalea = "0.17.0"
+tokio = { version = "1", default-features = false, features = ["sync"] }
+tracing = "0.1"
+
+[dev-dependencies]
+anyhow = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

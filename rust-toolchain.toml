@@ -1,0 +1,4 @@
+[toolchain]
+# azalea requires nightly, and simdnbt 0.11 doesn't build on mid-2026 nightlies
+channel = "nightly-2026-12-15"
+components = ["clippy", "rustfmt"]
